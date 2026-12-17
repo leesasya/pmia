@@ -1,0 +1,33 @@
+lot,sku,region,planned,arr_plan,p_short,tier
+CB-000,Cabai keriting,Jawa Barat,1200.0,8,1.0,Merah
+CB-001,Cabai keriting,Jawa Barat,1000.0,9,1.0,Merah
+CB-003,Cabai keriting,Jawa Barat,1000.0,9,1.0,Merah
+CB-005,Cabai keriting,Jawa Barat,1200.0,11,1.0,Merah
+CB-015,Cabai keriting,Jawa Barat,1200.0,9,1.0,Merah
+TM-028,Tomat,Jawa Barat,1500.0,11,1.0,Merah
+TM-025,Tomat,Jawa Barat,1500.0,10,1.0,Merah
+TM-016,Tomat,Jawa Barat,1000.0,8,1.0,Merah
+TM-029,Tomat,Jawa Barat,600.0,10,0.95,Merah
+CB-009,Cabai keriting,Jawa Barat,1500.0,11,0.93,Merah
+CB-008,Cabai keriting,Jawa Tengah,600.0,10,0.42,Oranye
+TM-018,Tomat,Jawa Timur,1500.0,10,0.33,Oranye
+CB-011,Cabai keriting,Jawa Tengah,400.0,11,0.28,Kuning
+TM-030,Tomat,Jawa Tengah,600.0,8,0.24,Kuning
+TM-027,Tomat,Jawa Timur,1200.0,10,0.22,Kuning
+CB-004,Cabai keriting,Jawa Timur,400.0,10,0.21,Kuning
+TM-026,Tomat,Jawa Timur,400.0,10,0.2,Kuning
+TM-023,Tomat,Jawa Timur,800.0,9,0.19,Kuning
+CB-012,Cabai keriting,Jawa Tengah,1200.0,9,0.19,Kuning
+TM-017,Tomat,Jawa Tengah,1000.0,10,0.17,Kuning
+TM-022,Tomat,Jawa Tengah,400.0,11,0.16,Kuning
+TM-020,Tomat,Jawa Tengah,1200.0,9,0.14,Kuning
+CB-014,Cabai keriting,Jawa Tengah,400.0,7,0.11,Kuning
+CB-007,Cabai keriting,Jawa Tengah,1200.0,7,0.09,Hijau
+TM-024,Tomat,Jawa Tengah,1000.0,10,0.09,Hijau
+CB-010,Cabai keriting,Jawa Timur,600.0,8,0.09,Hijau
+CB-013,Cabai keriting,Jawa Tengah,800.0,9,0.07,Hijau
+TM-019,Tomat,Jawa Timur,1200.0,10,0.07,Hijau
+TM-031,Tomat,Jawa Timur,800.0,10,0.07,Hijau
+CB-006,Cabai keriting,Jawa Tengah,1200.0,9,0.06,Hijau
+CB-002,Cabai keriting,Jawa Tengah,1200.0,7,0.06,Hijau
+TM-021,Tomat,Jawa Timur,400.0,8,0.06,Hijau
