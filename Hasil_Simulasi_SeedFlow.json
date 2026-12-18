@@ -1,0 +1,815 @@
+{
+  "utama": {
+    "prioritas": {
+      "x": 0,
+      "skor": 120.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 0.0,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 120,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        }
+      ]
+    },
+    "tenggat": {
+      "x": 60,
+      "skor": 42.0,
+      "unit_kurang": 14.0,
+      "risiko_a": 0.4,
+      "risiko_b": 0.0,
+      "risiko_total": 0.4,
+      "terburuk": 180,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 60,
+          "b": 60,
+          "kurang_a": 20,
+          "kurang_b": 0,
+          "rugi": 60
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 20,
+          "b": 60,
+          "kurang_a": 60,
+          "kurang_b": 0,
+          "rugi": 180
+        }
+      ]
+    },
+    "optimal": {
+      "x": 60,
+      "skor": 42.0,
+      "unit_kurang": 14.0,
+      "risiko_a": 0.4,
+      "risiko_b": 0.0,
+      "risiko_total": 0.4,
+      "terburuk": 180,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 60,
+          "b": 60,
+          "kurang_a": 20,
+          "kurang_b": 0,
+          "rugi": 60
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 20,
+          "b": 60,
+          "kurang_a": 60,
+          "kurang_b": 0,
+          "rugi": 180
+        }
+      ]
+    },
+    "kompromi": {
+      "x": 40,
+      "skor": 58.0,
+      "unit_kurang": 26.0,
+      "risiko_a": 0.15,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 160,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 40,
+          "b": 40,
+          "kurang_a": 40,
+          "kurang_b": 20,
+          "rugi": 160
+        }
+      ]
+    }
+  },
+  "lindungi_40": {
+    "prioritas": {
+      "x": 0,
+      "skor": 120.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 0.0,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 120,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        }
+      ]
+    },
+    "tenggat": {
+      "x": 40,
+      "skor": 58.0,
+      "unit_kurang": 26.0,
+      "risiko_a": 0.15,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 160,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 40,
+          "b": 40,
+          "kurang_a": 40,
+          "kurang_b": 20,
+          "rugi": 160
+        }
+      ]
+    },
+    "optimal": {
+      "x": 40,
+      "skor": 58.0,
+      "unit_kurang": 26.0,
+      "risiko_a": 0.15,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 160,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 40,
+          "b": 40,
+          "kurang_a": 40,
+          "kurang_b": 20,
+          "rugi": 160
+        }
+      ]
+    }
+  },
+  "tidak_masuk": {
+    "prioritas": {
+      "x": 0,
+      "skor": 120.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 0.0,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 120,
+      "cabang": [
+        {
+          "q": 0,
+          "p": 1.0,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        }
+      ]
+    },
+    "tenggat": {
+      "x": 60,
+      "skor": 180.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 1.0,
+      "risiko_b": 0.0,
+      "risiko_total": 1.0,
+      "terburuk": 180,
+      "cabang": [
+        {
+          "q": 0,
+          "p": 1.0,
+          "a": 20,
+          "b": 60,
+          "kurang_a": 60,
+          "kurang_b": 0,
+          "rugi": 180
+        }
+      ]
+    },
+    "optimal": {
+      "x": 0,
+      "skor": 120.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 0.0,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 120,
+      "cabang": [
+        {
+          "q": 0,
+          "p": 1.0,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        }
+      ]
+    }
+  },
+  "risiko_tinggi": {
+    "prioritas": {
+      "x": 0,
+      "skor": 120.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 0.0,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 120,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.2,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 40,
+          "p": 0.2,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 0,
+          "p": 0.6,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        }
+      ]
+    },
+    "tenggat": {
+      "x": 60,
+      "skor": 120.0,
+      "unit_kurang": 40.0,
+      "risiko_a": 0.8,
+      "risiko_b": 0.0,
+      "risiko_total": 0.8,
+      "terburuk": 180,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.2,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 40,
+          "p": 0.2,
+          "a": 60,
+          "b": 60,
+          "kurang_a": 20,
+          "kurang_b": 0,
+          "rugi": 60
+        },
+        {
+          "q": 0,
+          "p": 0.6,
+          "a": 20,
+          "b": 60,
+          "kurang_a": 60,
+          "kurang_b": 0,
+          "rugi": 180
+        }
+      ]
+    },
+    "optimal": {
+      "x": 40,
+      "skor": 112.0,
+      "unit_kurang": 44.0,
+      "risiko_a": 0.6,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 160,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.2,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 40,
+          "p": 0.2,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 0,
+          "p": 0.6,
+          "a": 40,
+          "b": 40,
+          "kurang_a": 40,
+          "kurang_b": 20,
+          "rugi": 160
+        }
+      ]
+    }
+  },
+  "menengah": {
+    "prioritas": {
+      "x": 0,
+      "skor": 120.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 0.0,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 120,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.25,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 40,
+          "p": 0.45,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 0,
+          "p": 0.3,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        }
+      ]
+    },
+    "tenggat": {
+      "x": 60,
+      "skor": 81.0,
+      "unit_kurang": 27.0,
+      "risiko_a": 0.75,
+      "risiko_b": 0.0,
+      "risiko_total": 0.75,
+      "terburuk": 180,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.25,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 40,
+          "p": 0.45,
+          "a": 60,
+          "b": 60,
+          "kurang_a": 20,
+          "kurang_b": 0,
+          "rugi": 60
+        },
+        {
+          "q": 0,
+          "p": 0.3,
+          "a": 20,
+          "b": 60,
+          "kurang_a": 60,
+          "kurang_b": 0,
+          "rugi": 180
+        }
+      ]
+    },
+    "optimal": {
+      "x": 40,
+      "skor": 76.0,
+      "unit_kurang": 32.0,
+      "risiko_a": 0.3,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 160,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.25,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 40,
+          "p": 0.45,
+          "a": 80,
+          "b": 40,
+          "kurang_a": 0,
+          "kurang_b": 20,
+          "rugi": 40
+        },
+        {
+          "q": 0,
+          "p": 0.3,
+          "a": 40,
+          "b": 40,
+          "kurang_a": 40,
+          "kurang_b": 20,
+          "rugi": 160
+        }
+      ]
+    }
+  },
+  "cukup": {
+    "prioritas": {
+      "x": 60,
+      "skor": 0.0,
+      "unit_kurang": 0.0,
+      "risiko_a": 0.0,
+      "risiko_b": 0.0,
+      "risiko_total": 0.0,
+      "terburuk": 0,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        }
+      ]
+    },
+    "tenggat": {
+      "x": 60,
+      "skor": 0.0,
+      "unit_kurang": 0.0,
+      "risiko_a": 0.0,
+      "risiko_b": 0.0,
+      "risiko_total": 0.0,
+      "terburuk": 0,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        }
+      ]
+    },
+    "optimal": {
+      "x": 60,
+      "skor": 0.0,
+      "unit_kurang": 0.0,
+      "risiko_a": 0.0,
+      "risiko_b": 0.0,
+      "risiko_total": 0.0,
+      "terburuk": 0,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 80,
+          "b": 60,
+          "kurang_a": 0,
+          "kurang_b": 0,
+          "rugi": 0
+        }
+      ]
+    }
+  },
+  "semua_terikat": {
+    "prioritas": {
+      "x": 0,
+      "skor": 120.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 0.0,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 120,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        }
+      ]
+    },
+    "tenggat": {
+      "x": 0,
+      "skor": 120.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 0.0,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 120,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        }
+      ]
+    },
+    "optimal": {
+      "x": 0,
+      "skor": 120.0,
+      "unit_kurang": 60.0,
+      "risiko_a": 0.0,
+      "risiko_b": 1.0,
+      "risiko_total": 1.0,
+      "terburuk": 120,
+      "cabang": [
+        {
+          "q": 80,
+          "p": 0.6,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 40,
+          "p": 0.25,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        },
+        {
+          "q": 0,
+          "p": 0.15,
+          "a": 80,
+          "b": 0,
+          "kurang_a": 0,
+          "kurang_b": 60,
+          "rugi": 120
+        }
+      ]
+    }
+  },
+  "waktu_komputasi_lokal": {
+    "prioritas": {
+      "n": 301,
+      "median_ms": 0.0063,
+      "p95_ms": 0.0076
+    },
+    "tenggat": {
+      "n": 301,
+      "median_ms": 0.0037,
+      "p95_ms": 0.0081
+    },
+    "optimal": {
+      "n": 301,
+      "median_ms": 1.2584,
+      "p95_ms": 1.8104
+    }
+  }
+}
