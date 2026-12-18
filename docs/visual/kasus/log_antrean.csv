@@ -1,0 +1,321 @@
+﻿beban_awal_jam;rencana;skenario;bobot_pct;lot;volume;tiba_jam;mulai_jam;tunggu_jam;selesai_inspeksi_jam;siap_jam;tepat_waktu
+0;Aktif;S1;35;Utama 1;500;-16;-16;0;-14;-10;1
+0;Aktif;S1;35;Utama 2;400;-15;-14;1;-12;-8;1
+0;Aktif;S2;15;Utama 1;500;-16;-16;0;-14;-10;1
+0;Aktif;S2;15;Utama 2;400;-15;-14;1;-12;-8;1
+0;Aktif;S3;30;Utama 1;400;-16;-16;0;-14;-10;1
+0;Aktif;S3;30;Utama 2;300;-15;-14;1;-12;-8;1
+0;Aktif;S4;15;Utama 1;300;-16;-16;0;-14;-10;1
+0;Aktif;S4;15;Utama 2;200;-15;-14;1;-12;-8;1
+0;Aktif;S5;5;Utama 1;300;-16;-16;0;-14;-10;1
+0;Aktif;S5;5;Utama 2;200;-15;-14;1;-12;-8;1
+0;Lokal;S1;35;Utama 1;500;-16;-16;0;-14;-10;1
+0;Lokal;S1;35;Utama 2;400;-15;-14;1;-12;-8;1
+0;Lokal;S1;35;Cadangan;200;-10;-10;0;-8;-4;1
+0;Lokal;S2;15;Utama 1;500;-16;-16;0;-14;-10;1
+0;Lokal;S2;15;Utama 2;400;-15;-14;1;-12;-8;1
+0;Lokal;S2;15;Cadangan;200;-10;-10;0;-8;-4;1
+0;Lokal;S3;30;Utama 1;400;-16;-16;0;-14;-10;1
+0;Lokal;S3;30;Utama 2;300;-15;-14;1;-12;-8;1
+0;Lokal;S3;30;Cadangan;200;-10;-10;0;-8;-4;1
+0;Lokal;S4;15;Utama 1;300;-16;-16;0;-14;-10;1
+0;Lokal;S4;15;Utama 2;200;-15;-14;1;-12;-8;1
+0;Lokal;S4;15;Cadangan;200;-1;-1;0;1;5;0
+0;Lokal;S5;5;Utama 1;300;-16;-16;0;-14;-10;1
+0;Lokal;S5;5;Utama 2;200;-15;-14;1;-12;-8;1
+0;Lokal;S5;5;Cadangan;200;-1;-1;0;1;5;0
+0;Lintas wilayah;S1;35;Utama 1;500;-16;-16;0;-14;-10;1
+0;Lintas wilayah;S1;35;Utama 2;400;-15;-14;1;-12;-8;1
+0;Lintas wilayah;S1;35;Cadangan;200;-10;-10;0;-8;-4;1
+0;Lintas wilayah;S2;15;Utama 1;500;-16;-16;0;-14;-10;1
+0;Lintas wilayah;S2;15;Utama 2;400;-15;-14;1;-12;-8;1
+0;Lintas wilayah;S2;15;Cadangan;200;-1;-1;0;1;5;0
+0;Lintas wilayah;S3;30;Utama 1;400;-16;-16;0;-14;-10;1
+0;Lintas wilayah;S3;30;Utama 2;300;-15;-14;1;-12;-8;1
+0;Lintas wilayah;S3;30;Cadangan;200;-10;-10;0;-8;-4;1
+0;Lintas wilayah;S4;15;Utama 1;300;-16;-16;0;-14;-10;1
+0;Lintas wilayah;S4;15;Utama 2;200;-15;-14;1;-12;-8;1
+0;Lintas wilayah;S4;15;Cadangan;200;-10;-10;0;-8;-4;1
+0;Lintas wilayah;S5;5;Utama 1;300;-16;-16;0;-14;-10;1
+0;Lintas wilayah;S5;5;Utama 2;200;-15;-14;1;-12;-8;1
+0;Lintas wilayah;S5;5;Cadangan;200;-1;-1;0;1;5;0
+1;Aktif;S1;35;Utama 1;500;-16;-15;1;-13;-9;1
+1;Aktif;S1;35;Utama 2;400;-15;-13;2;-11;-7;1
+1;Aktif;S2;15;Utama 1;500;-16;-15;1;-13;-9;1
+1;Aktif;S2;15;Utama 2;400;-15;-13;2;-11;-7;1
+1;Aktif;S3;30;Utama 1;400;-16;-15;1;-13;-9;1
+1;Aktif;S3;30;Utama 2;300;-15;-13;2;-11;-7;1
+1;Aktif;S4;15;Utama 1;300;-16;-15;1;-13;-9;1
+1;Aktif;S4;15;Utama 2;200;-15;-13;2;-11;-7;1
+1;Aktif;S5;5;Utama 1;300;-16;-15;1;-13;-9;1
+1;Aktif;S5;5;Utama 2;200;-15;-13;2;-11;-7;1
+1;Lokal;S1;35;Utama 1;500;-16;-15;1;-13;-9;1
+1;Lokal;S1;35;Utama 2;400;-15;-13;2;-11;-7;1
+1;Lokal;S1;35;Cadangan;200;-10;-10;0;-8;-4;1
+1;Lokal;S2;15;Utama 1;500;-16;-15;1;-13;-9;1
+1;Lokal;S2;15;Utama 2;400;-15;-13;2;-11;-7;1
+1;Lokal;S2;15;Cadangan;200;-10;-10;0;-8;-4;1
+1;Lokal;S3;30;Utama 1;400;-16;-15;1;-13;-9;1
+1;Lokal;S3;30;Utama 2;300;-15;-13;2;-11;-7;1
+1;Lokal;S3;30;Cadangan;200;-10;-10;0;-8;-4;1
+1;Lokal;S4;15;Utama 1;300;-16;-15;1;-13;-9;1
+1;Lokal;S4;15;Utama 2;200;-15;-13;2;-11;-7;1
+1;Lokal;S4;15;Cadangan;200;-1;-1;0;1;5;0
+1;Lokal;S5;5;Utama 1;300;-16;-15;1;-13;-9;1
+1;Lokal;S5;5;Utama 2;200;-15;-13;2;-11;-7;1
+1;Lokal;S5;5;Cadangan;200;-1;-1;0;1;5;0
+1;Lintas wilayah;S1;35;Utama 1;500;-16;-15;1;-13;-9;1
+1;Lintas wilayah;S1;35;Utama 2;400;-15;-13;2;-11;-7;1
+1;Lintas wilayah;S1;35;Cadangan;200;-10;-10;0;-8;-4;1
+1;Lintas wilayah;S2;15;Utama 1;500;-16;-15;1;-13;-9;1
+1;Lintas wilayah;S2;15;Utama 2;400;-15;-13;2;-11;-7;1
+1;Lintas wilayah;S2;15;Cadangan;200;-1;-1;0;1;5;0
+1;Lintas wilayah;S3;30;Utama 1;400;-16;-15;1;-13;-9;1
+1;Lintas wilayah;S3;30;Utama 2;300;-15;-13;2;-11;-7;1
+1;Lintas wilayah;S3;30;Cadangan;200;-10;-10;0;-8;-4;1
+1;Lintas wilayah;S4;15;Utama 1;300;-16;-15;1;-13;-9;1
+1;Lintas wilayah;S4;15;Utama 2;200;-15;-13;2;-11;-7;1
+1;Lintas wilayah;S4;15;Cadangan;200;-10;-10;0;-8;-4;1
+1;Lintas wilayah;S5;5;Utama 1;300;-16;-15;1;-13;-9;1
+1;Lintas wilayah;S5;5;Utama 2;200;-15;-13;2;-11;-7;1
+1;Lintas wilayah;S5;5;Cadangan;200;-1;-1;0;1;5;0
+2;Aktif;S1;35;Utama 1;500;-16;-14;2;-12;-8;1
+2;Aktif;S1;35;Utama 2;400;-15;-12;3;-10;-6;1
+2;Aktif;S2;15;Utama 1;500;-16;-14;2;-12;-8;1
+2;Aktif;S2;15;Utama 2;400;-15;-12;3;-10;-6;1
+2;Aktif;S3;30;Utama 1;400;-16;-14;2;-12;-8;1
+2;Aktif;S3;30;Utama 2;300;-15;-12;3;-10;-6;1
+2;Aktif;S4;15;Utama 1;300;-16;-14;2;-12;-8;1
+2;Aktif;S4;15;Utama 2;200;-15;-12;3;-10;-6;1
+2;Aktif;S5;5;Utama 1;300;-16;-14;2;-12;-8;1
+2;Aktif;S5;5;Utama 2;200;-15;-12;3;-10;-6;1
+2;Lokal;S1;35;Utama 1;500;-16;-14;2;-12;-8;1
+2;Lokal;S1;35;Utama 2;400;-15;-12;3;-10;-6;1
+2;Lokal;S1;35;Cadangan;200;-10;-10;0;-8;-4;1
+2;Lokal;S2;15;Utama 1;500;-16;-14;2;-12;-8;1
+2;Lokal;S2;15;Utama 2;400;-15;-12;3;-10;-6;1
+2;Lokal;S2;15;Cadangan;200;-10;-10;0;-8;-4;1
+2;Lokal;S3;30;Utama 1;400;-16;-14;2;-12;-8;1
+2;Lokal;S3;30;Utama 2;300;-15;-12;3;-10;-6;1
+2;Lokal;S3;30;Cadangan;200;-10;-10;0;-8;-4;1
+2;Lokal;S4;15;Utama 1;300;-16;-14;2;-12;-8;1
+2;Lokal;S4;15;Utama 2;200;-15;-12;3;-10;-6;1
+2;Lokal;S4;15;Cadangan;200;-1;-1;0;1;5;0
+2;Lokal;S5;5;Utama 1;300;-16;-14;2;-12;-8;1
+2;Lokal;S5;5;Utama 2;200;-15;-12;3;-10;-6;1
+2;Lokal;S5;5;Cadangan;200;-1;-1;0;1;5;0
+2;Lintas wilayah;S1;35;Utama 1;500;-16;-14;2;-12;-8;1
+2;Lintas wilayah;S1;35;Utama 2;400;-15;-12;3;-10;-6;1
+2;Lintas wilayah;S1;35;Cadangan;200;-10;-10;0;-8;-4;1
+2;Lintas wilayah;S2;15;Utama 1;500;-16;-14;2;-12;-8;1
+2;Lintas wilayah;S2;15;Utama 2;400;-15;-12;3;-10;-6;1
+2;Lintas wilayah;S2;15;Cadangan;200;-1;-1;0;1;5;0
+2;Lintas wilayah;S3;30;Utama 1;400;-16;-14;2;-12;-8;1
+2;Lintas wilayah;S3;30;Utama 2;300;-15;-12;3;-10;-6;1
+2;Lintas wilayah;S3;30;Cadangan;200;-10;-10;0;-8;-4;1
+2;Lintas wilayah;S4;15;Utama 1;300;-16;-14;2;-12;-8;1
+2;Lintas wilayah;S4;15;Utama 2;200;-15;-12;3;-10;-6;1
+2;Lintas wilayah;S4;15;Cadangan;200;-10;-10;0;-8;-4;1
+2;Lintas wilayah;S5;5;Utama 1;300;-16;-14;2;-12;-8;1
+2;Lintas wilayah;S5;5;Utama 2;200;-15;-12;3;-10;-6;1
+2;Lintas wilayah;S5;5;Cadangan;200;-1;-1;0;1;5;0
+3;Aktif;S1;35;Utama 1;500;-16;-13;3;-11;-7;1
+3;Aktif;S1;35;Utama 2;400;-15;-11;4;-9;-5;1
+3;Aktif;S2;15;Utama 1;500;-16;-13;3;-11;-7;1
+3;Aktif;S2;15;Utama 2;400;-15;-11;4;-9;-5;1
+3;Aktif;S3;30;Utama 1;400;-16;-13;3;-11;-7;1
+3;Aktif;S3;30;Utama 2;300;-15;-11;4;-9;-5;1
+3;Aktif;S4;15;Utama 1;300;-16;-13;3;-11;-7;1
+3;Aktif;S4;15;Utama 2;200;-15;-11;4;-9;-5;1
+3;Aktif;S5;5;Utama 1;300;-16;-13;3;-11;-7;1
+3;Aktif;S5;5;Utama 2;200;-15;-11;4;-9;-5;1
+3;Lokal;S1;35;Utama 1;500;-16;-13;3;-11;-7;1
+3;Lokal;S1;35;Utama 2;400;-15;-11;4;-9;-5;1
+3;Lokal;S1;35;Cadangan;200;-10;-9;1;-7;-3;1
+3;Lokal;S2;15;Utama 1;500;-16;-13;3;-11;-7;1
+3;Lokal;S2;15;Utama 2;400;-15;-11;4;-9;-5;1
+3;Lokal;S2;15;Cadangan;200;-10;-9;1;-7;-3;1
+3;Lokal;S3;30;Utama 1;400;-16;-13;3;-11;-7;1
+3;Lokal;S3;30;Utama 2;300;-15;-11;4;-9;-5;1
+3;Lokal;S3;30;Cadangan;200;-10;-9;1;-7;-3;1
+3;Lokal;S4;15;Utama 1;300;-16;-13;3;-11;-7;1
+3;Lokal;S4;15;Utama 2;200;-15;-11;4;-9;-5;1
+3;Lokal;S4;15;Cadangan;200;-1;-1;0;1;5;0
+3;Lokal;S5;5;Utama 1;300;-16;-13;3;-11;-7;1
+3;Lokal;S5;5;Utama 2;200;-15;-11;4;-9;-5;1
+3;Lokal;S5;5;Cadangan;200;-1;-1;0;1;5;0
+3;Lintas wilayah;S1;35;Utama 1;500;-16;-13;3;-11;-7;1
+3;Lintas wilayah;S1;35;Utama 2;400;-15;-11;4;-9;-5;1
+3;Lintas wilayah;S1;35;Cadangan;200;-10;-9;1;-7;-3;1
+3;Lintas wilayah;S2;15;Utama 1;500;-16;-13;3;-11;-7;1
+3;Lintas wilayah;S2;15;Utama 2;400;-15;-11;4;-9;-5;1
+3;Lintas wilayah;S2;15;Cadangan;200;-1;-1;0;1;5;0
+3;Lintas wilayah;S3;30;Utama 1;400;-16;-13;3;-11;-7;1
+3;Lintas wilayah;S3;30;Utama 2;300;-15;-11;4;-9;-5;1
+3;Lintas wilayah;S3;30;Cadangan;200;-10;-9;1;-7;-3;1
+3;Lintas wilayah;S4;15;Utama 1;300;-16;-13;3;-11;-7;1
+3;Lintas wilayah;S4;15;Utama 2;200;-15;-11;4;-9;-5;1
+3;Lintas wilayah;S4;15;Cadangan;200;-10;-9;1;-7;-3;1
+3;Lintas wilayah;S5;5;Utama 1;300;-16;-13;3;-11;-7;1
+3;Lintas wilayah;S5;5;Utama 2;200;-15;-11;4;-9;-5;1
+3;Lintas wilayah;S5;5;Cadangan;200;-1;-1;0;1;5;0
+4;Aktif;S1;35;Utama 1;500;-16;-12;4;-10;-6;1
+4;Aktif;S1;35;Utama 2;400;-15;-10;5;-8;-4;1
+4;Aktif;S2;15;Utama 1;500;-16;-12;4;-10;-6;1
+4;Aktif;S2;15;Utama 2;400;-15;-10;5;-8;-4;1
+4;Aktif;S3;30;Utama 1;400;-16;-12;4;-10;-6;1
+4;Aktif;S3;30;Utama 2;300;-15;-10;5;-8;-4;1
+4;Aktif;S4;15;Utama 1;300;-16;-12;4;-10;-6;1
+4;Aktif;S4;15;Utama 2;200;-15;-10;5;-8;-4;1
+4;Aktif;S5;5;Utama 1;300;-16;-12;4;-10;-6;1
+4;Aktif;S5;5;Utama 2;200;-15;-10;5;-8;-4;1
+4;Lokal;S1;35;Utama 1;500;-16;-12;4;-10;-6;1
+4;Lokal;S1;35;Utama 2;400;-15;-10;5;-8;-4;1
+4;Lokal;S1;35;Cadangan;200;-10;-8;2;-6;-2;1
+4;Lokal;S2;15;Utama 1;500;-16;-12;4;-10;-6;1
+4;Lokal;S2;15;Utama 2;400;-15;-10;5;-8;-4;1
+4;Lokal;S2;15;Cadangan;200;-10;-8;2;-6;-2;1
+4;Lokal;S3;30;Utama 1;400;-16;-12;4;-10;-6;1
+4;Lokal;S3;30;Utama 2;300;-15;-10;5;-8;-4;1
+4;Lokal;S3;30;Cadangan;200;-10;-8;2;-6;-2;1
+4;Lokal;S4;15;Utama 1;300;-16;-12;4;-10;-6;1
+4;Lokal;S4;15;Utama 2;200;-15;-10;5;-8;-4;1
+4;Lokal;S4;15;Cadangan;200;-1;-1;0;1;5;0
+4;Lokal;S5;5;Utama 1;300;-16;-12;4;-10;-6;1
+4;Lokal;S5;5;Utama 2;200;-15;-10;5;-8;-4;1
+4;Lokal;S5;5;Cadangan;200;-1;-1;0;1;5;0
+4;Lintas wilayah;S1;35;Utama 1;500;-16;-12;4;-10;-6;1
+4;Lintas wilayah;S1;35;Utama 2;400;-15;-10;5;-8;-4;1
+4;Lintas wilayah;S1;35;Cadangan;200;-10;-8;2;-6;-2;1
+4;Lintas wilayah;S2;15;Utama 1;500;-16;-12;4;-10;-6;1
+4;Lintas wilayah;S2;15;Utama 2;400;-15;-10;5;-8;-4;1
+4;Lintas wilayah;S2;15;Cadangan;200;-1;-1;0;1;5;0
+4;Lintas wilayah;S3;30;Utama 1;400;-16;-12;4;-10;-6;1
+4;Lintas wilayah;S3;30;Utama 2;300;-15;-10;5;-8;-4;1
+4;Lintas wilayah;S3;30;Cadangan;200;-10;-8;2;-6;-2;1
+4;Lintas wilayah;S4;15;Utama 1;300;-16;-12;4;-10;-6;1
+4;Lintas wilayah;S4;15;Utama 2;200;-15;-10;5;-8;-4;1
+4;Lintas wilayah;S4;15;Cadangan;200;-10;-8;2;-6;-2;1
+4;Lintas wilayah;S5;5;Utama 1;300;-16;-12;4;-10;-6;1
+4;Lintas wilayah;S5;5;Utama 2;200;-15;-10;5;-8;-4;1
+4;Lintas wilayah;S5;5;Cadangan;200;-1;-1;0;1;5;0
+5;Aktif;S1;35;Utama 1;500;-16;-11;5;-9;-5;1
+5;Aktif;S1;35;Utama 2;400;-15;-9;6;-7;-3;1
+5;Aktif;S2;15;Utama 1;500;-16;-11;5;-9;-5;1
+5;Aktif;S2;15;Utama 2;400;-15;-9;6;-7;-3;1
+5;Aktif;S3;30;Utama 1;400;-16;-11;5;-9;-5;1
+5;Aktif;S3;30;Utama 2;300;-15;-9;6;-7;-3;1
+5;Aktif;S4;15;Utama 1;300;-16;-11;5;-9;-5;1
+5;Aktif;S4;15;Utama 2;200;-15;-9;6;-7;-3;1
+5;Aktif;S5;5;Utama 1;300;-16;-11;5;-9;-5;1
+5;Aktif;S5;5;Utama 2;200;-15;-9;6;-7;-3;1
+5;Lokal;S1;35;Utama 1;500;-16;-11;5;-9;-5;1
+5;Lokal;S1;35;Utama 2;400;-15;-9;6;-7;-3;1
+5;Lokal;S1;35;Cadangan;200;-10;-7;3;-5;-1;1
+5;Lokal;S2;15;Utama 1;500;-16;-11;5;-9;-5;1
+5;Lokal;S2;15;Utama 2;400;-15;-9;6;-7;-3;1
+5;Lokal;S2;15;Cadangan;200;-10;-7;3;-5;-1;1
+5;Lokal;S3;30;Utama 1;400;-16;-11;5;-9;-5;1
+5;Lokal;S3;30;Utama 2;300;-15;-9;6;-7;-3;1
+5;Lokal;S3;30;Cadangan;200;-10;-7;3;-5;-1;1
+5;Lokal;S4;15;Utama 1;300;-16;-11;5;-9;-5;1
+5;Lokal;S4;15;Utama 2;200;-15;-9;6;-7;-3;1
+5;Lokal;S4;15;Cadangan;200;-1;-1;0;1;5;0
+5;Lokal;S5;5;Utama 1;300;-16;-11;5;-9;-5;1
+5;Lokal;S5;5;Utama 2;200;-15;-9;6;-7;-3;1
+5;Lokal;S5;5;Cadangan;200;-1;-1;0;1;5;0
+5;Lintas wilayah;S1;35;Utama 1;500;-16;-11;5;-9;-5;1
+5;Lintas wilayah;S1;35;Utama 2;400;-15;-9;6;-7;-3;1
+5;Lintas wilayah;S1;35;Cadangan;200;-10;-7;3;-5;-1;1
+5;Lintas wilayah;S2;15;Utama 1;500;-16;-11;5;-9;-5;1
+5;Lintas wilayah;S2;15;Utama 2;400;-15;-9;6;-7;-3;1
+5;Lintas wilayah;S2;15;Cadangan;200;-1;-1;0;1;5;0
+5;Lintas wilayah;S3;30;Utama 1;400;-16;-11;5;-9;-5;1
+5;Lintas wilayah;S3;30;Utama 2;300;-15;-9;6;-7;-3;1
+5;Lintas wilayah;S3;30;Cadangan;200;-10;-7;3;-5;-1;1
+5;Lintas wilayah;S4;15;Utama 1;300;-16;-11;5;-9;-5;1
+5;Lintas wilayah;S4;15;Utama 2;200;-15;-9;6;-7;-3;1
+5;Lintas wilayah;S4;15;Cadangan;200;-10;-7;3;-5;-1;1
+5;Lintas wilayah;S5;5;Utama 1;300;-16;-11;5;-9;-5;1
+5;Lintas wilayah;S5;5;Utama 2;200;-15;-9;6;-7;-3;1
+5;Lintas wilayah;S5;5;Cadangan;200;-1;-1;0;1;5;0
+6;Aktif;S1;35;Utama 1;500;-16;-10;6;-8;-4;1
+6;Aktif;S1;35;Utama 2;400;-15;-8;7;-6;-2;1
+6;Aktif;S2;15;Utama 1;500;-16;-10;6;-8;-4;1
+6;Aktif;S2;15;Utama 2;400;-15;-8;7;-6;-2;1
+6;Aktif;S3;30;Utama 1;400;-16;-10;6;-8;-4;1
+6;Aktif;S3;30;Utama 2;300;-15;-8;7;-6;-2;1
+6;Aktif;S4;15;Utama 1;300;-16;-10;6;-8;-4;1
+6;Aktif;S4;15;Utama 2;200;-15;-8;7;-6;-2;1
+6;Aktif;S5;5;Utama 1;300;-16;-10;6;-8;-4;1
+6;Aktif;S5;5;Utama 2;200;-15;-8;7;-6;-2;1
+6;Lokal;S1;35;Utama 1;500;-16;-10;6;-8;-4;1
+6;Lokal;S1;35;Utama 2;400;-15;-8;7;-6;-2;1
+6;Lokal;S1;35;Cadangan;200;-10;-6;4;-4;0;1
+6;Lokal;S2;15;Utama 1;500;-16;-10;6;-8;-4;1
+6;Lokal;S2;15;Utama 2;400;-15;-8;7;-6;-2;1
+6;Lokal;S2;15;Cadangan;200;-10;-6;4;-4;0;1
+6;Lokal;S3;30;Utama 1;400;-16;-10;6;-8;-4;1
+6;Lokal;S3;30;Utama 2;300;-15;-8;7;-6;-2;1
+6;Lokal;S3;30;Cadangan;200;-10;-6;4;-4;0;1
+6;Lokal;S4;15;Utama 1;300;-16;-10;6;-8;-4;1
+6;Lokal;S4;15;Utama 2;200;-15;-8;7;-6;-2;1
+6;Lokal;S4;15;Cadangan;200;-1;-1;0;1;5;0
+6;Lokal;S5;5;Utama 1;300;-16;-10;6;-8;-4;1
+6;Lokal;S5;5;Utama 2;200;-15;-8;7;-6;-2;1
+6;Lokal;S5;5;Cadangan;200;-1;-1;0;1;5;0
+6;Lintas wilayah;S1;35;Utama 1;500;-16;-10;6;-8;-4;1
+6;Lintas wilayah;S1;35;Utama 2;400;-15;-8;7;-6;-2;1
+6;Lintas wilayah;S1;35;Cadangan;200;-10;-6;4;-4;0;1
+6;Lintas wilayah;S2;15;Utama 1;500;-16;-10;6;-8;-4;1
+6;Lintas wilayah;S2;15;Utama 2;400;-15;-8;7;-6;-2;1
+6;Lintas wilayah;S2;15;Cadangan;200;-1;-1;0;1;5;0
+6;Lintas wilayah;S3;30;Utama 1;400;-16;-10;6;-8;-4;1
+6;Lintas wilayah;S3;30;Utama 2;300;-15;-8;7;-6;-2;1
+6;Lintas wilayah;S3;30;Cadangan;200;-10;-6;4;-4;0;1
+6;Lintas wilayah;S4;15;Utama 1;300;-16;-10;6;-8;-4;1
+6;Lintas wilayah;S4;15;Utama 2;200;-15;-8;7;-6;-2;1
+6;Lintas wilayah;S4;15;Cadangan;200;-10;-6;4;-4;0;1
+6;Lintas wilayah;S5;5;Utama 1;300;-16;-10;6;-8;-4;1
+6;Lintas wilayah;S5;5;Utama 2;200;-15;-8;7;-6;-2;1
+6;Lintas wilayah;S5;5;Cadangan;200;-1;-1;0;1;5;0
+7;Aktif;S1;35;Utama 1;500;-16;-9;7;-7;-3;1
+7;Aktif;S1;35;Utama 2;400;-15;-7;8;-5;-1;1
+7;Aktif;S2;15;Utama 1;500;-16;-9;7;-7;-3;1
+7;Aktif;S2;15;Utama 2;400;-15;-7;8;-5;-1;1
+7;Aktif;S3;30;Utama 1;400;-16;-9;7;-7;-3;1
+7;Aktif;S3;30;Utama 2;300;-15;-7;8;-5;-1;1
+7;Aktif;S4;15;Utama 1;300;-16;-9;7;-7;-3;1
+7;Aktif;S4;15;Utama 2;200;-15;-7;8;-5;-1;1
+7;Aktif;S5;5;Utama 1;300;-16;-9;7;-7;-3;1
+7;Aktif;S5;5;Utama 2;200;-15;-7;8;-5;-1;1
+7;Lokal;S1;35;Utama 1;500;-16;-9;7;-7;-3;1
+7;Lokal;S1;35;Utama 2;400;-15;-7;8;-5;-1;1
+7;Lokal;S1;35;Cadangan;200;-10;-5;5;-3;1;0
+7;Lokal;S2;15;Utama 1;500;-16;-9;7;-7;-3;1
+7;Lokal;S2;15;Utama 2;400;-15;-7;8;-5;-1;1
+7;Lokal;S2;15;Cadangan;200;-10;-5;5;-3;1;0
+7;Lokal;S3;30;Utama 1;400;-16;-9;7;-7;-3;1
+7;Lokal;S3;30;Utama 2;300;-15;-7;8;-5;-1;1
+7;Lokal;S3;30;Cadangan;200;-10;-5;5;-3;1;0
+7;Lokal;S4;15;Utama 1;300;-16;-9;7;-7;-3;1
+7;Lokal;S4;15;Utama 2;200;-15;-7;8;-5;-1;1
+7;Lokal;S4;15;Cadangan;200;-1;-1;0;1;5;0
+7;Lokal;S5;5;Utama 1;300;-16;-9;7;-7;-3;1
+7;Lokal;S5;5;Utama 2;200;-15;-7;8;-5;-1;1
+7;Lokal;S5;5;Cadangan;200;-1;-1;0;1;5;0
+7;Lintas wilayah;S1;35;Utama 1;500;-16;-9;7;-7;-3;1
+7;Lintas wilayah;S1;35;Utama 2;400;-15;-7;8;-5;-1;1
+7;Lintas wilayah;S1;35;Cadangan;200;-10;-5;5;-3;1;0
+7;Lintas wilayah;S2;15;Utama 1;500;-16;-9;7;-7;-3;1
+7;Lintas wilayah;S2;15;Utama 2;400;-15;-7;8;-5;-1;1
+7;Lintas wilayah;S2;15;Cadangan;200;-1;-1;0;1;5;0
+7;Lintas wilayah;S3;30;Utama 1;400;-16;-9;7;-7;-3;1
+7;Lintas wilayah;S3;30;Utama 2;300;-15;-7;8;-5;-1;1
+7;Lintas wilayah;S3;30;Cadangan;200;-10;-5;5;-3;1;0
+7;Lintas wilayah;S4;15;Utama 1;300;-16;-9;7;-7;-3;1
+7;Lintas wilayah;S4;15;Utama 2;200;-15;-7;8;-5;-1;1
+7;Lintas wilayah;S4;15;Cadangan;200;-10;-5;5;-3;1;0
+7;Lintas wilayah;S5;5;Utama 1;300;-16;-9;7;-7;-3;1
+7;Lintas wilayah;S5;5;Utama 2;200;-15;-7;8;-5;-1;1
+7;Lintas wilayah;S5;5;Cadangan;200;-1;-1;0;1;5;0
